@@ -43,4 +43,4 @@ Push this folder to a GitHub repository, then deploy to a Node.js hosting servic
 - This starter has no rate limiting, CSRF token protection, image upload, or achievement editing.
 - Profile and achievements initially contain sample data. Achievement entries can be edited in JSON only.
 - Production deployment should add a persistent session store, CSRF protection, login rate limiting, backups, and appropriate monitoring.
-app.set('trust proxy', 1);
+
