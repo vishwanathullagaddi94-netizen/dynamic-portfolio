@@ -9,6 +9,7 @@ const port = process.env.PORT || 3000;
 const password = process.env.ADMIN_PASSWORD;
 if (!password) { console.error('Set ADMIN_PASSWORD before starting the server.'); process.exit(1); }
 app.disable('x-powered-by');
+app.set('trust proxy', 1);
 app.use(express.json({limit:'32kb'}));
 app.use(session({secret:process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex'),resave:false,saveUninitialized:false,cookie:{httpOnly:true,sameSite:'strict',secure:process.env.NODE_ENV==='production',maxAge:3600000}}));
 app.use(express.static(path.join(__dirname,'public'),{index:'index.html'}));
