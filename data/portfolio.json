@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "name": "vishwanath.ullagaddi",
+    "title": "Student • Developer • Creator",
+    "bio": "I build thoughtful digital experiences and enjoy learning new technologies.",
+    "email": "vishwanathullagaddi94@gmail.com",
+    "github": "https://github.com/",
+    "location": "Bengaluru, India"
+  },
+  "skills": [
+    {
+      "id": "s1",
+      "name": "HTML & CSS",
+      "level": "Advanced"
+    },
+    {
+      "id": "s2",
+      "name": "JavaScript",
+      "level": "Intermediate"
+    },
+    {
+      "id": "s3",
+      "name": "C / C++",
+      "level": "Intermediate"
+    }
+  ],
+  "projects": [
+    {
+      "id": "6c35c829-4451-4a29-86ad-0d7a98c6dd2b",
+      "title": "tech pulse",
+      "description": "",
+      "stack": "",
+      "link": ""
+    },
+    {
+      "id": "p1",
+      "title": "Student Management System",
+      "description": "A simple application for managing student records and workflows.",
+      "stack": "JavaScript, HTML, CSS",
+      "link": "https://github.com/"
+    },
+    {
+      "id": "p2",
+      "title": "Personal Portfolio",
+      "description": "A dynamic portfolio with a REST API and an admin dashboard.",
+      "stack": "Node.js, Express, JavaScript",
+      "link": "https://github.com/"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "a1",
+      "title": "Learning by building",
+      "description": "Replace this sample with your real certifications and achievements."
+    }
+  ]
+}
